@@ -1,0 +1,3 @@
+PySide6>=6.5
+ezdxf>=1.1
+openpyxl>=3.1

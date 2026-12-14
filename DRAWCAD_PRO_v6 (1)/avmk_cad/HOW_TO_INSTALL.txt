@@ -1,0 +1,10 @@
+DRAWCAD PRO - HOW TO INSTALL (Windows)
+
+Easy way (no Python): use GitHub Actions - see HOW_TO_UPDATE_GITHUB.txt
+  After the build is green, download DRAWCADPRO-windows, extract it and double-click DRAWCADPRO.exe
+
+Python way:
+  1. Install Python 3.12 from python.org (tick "Add python.exe to PATH")
+  2. Double-click build_windows.bat and wait 5-10 minutes
+  3. Open dist\DRAWCADPRO and double-click DRAWCADPRO.exe
+Keep the whole DRAWCADPRO folder together (do not move only the exe).

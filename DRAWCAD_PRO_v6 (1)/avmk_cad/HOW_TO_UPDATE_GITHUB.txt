@@ -1,0 +1,11 @@
+UPDATE the app (after getting a new ZIP from Claude)
+
+1. Extract the new ZIP. You will see a folder named  avmk_cad
+2. Open your repo on github.com. If your files live inside a folder (for example DRAWCAD_PRO_v4),
+   click that folder so you are INSIDE it (you should see the folder avmk_cad there).
+3. Add file > Upload files, drag the folder  avmk_cad  (the folder itself) into the box, wait, Commit changes.
+   The build starts by itself - the build file does not change.
+4. Actions tab > newest run > wait for the green tick > Artifacts > download > Extract > run DRAWCADPRO.exe
+Keep the whole DRAWCADPRO folder together (the exe needs the _internal folder next to it).
+
+DWG: install the free "ODA File Converter" (Open Design Alliance) once on the PC. Then File > Save makes real .dwg files.
