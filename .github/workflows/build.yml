@@ -1,23 +1,27 @@
-name: Build DRAWCAD PRO
-on:
-  workflow_dispatch:
-  push:
-    branches: [main]
+name: Build
+
+on: [push, workflow_dispatch]
+
 jobs:
   build:
     runs-on: windows-latest
-    defaults:
-      run:
-        working-directory: DRAWCAD_PRO_v5/avmk_cad
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
-      - run: pip install -r requirements.txt pyinstaller
-      - run: python tests/test_core.py
-      - run: python build_exe.py
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt pyinstaller
+
+      - name: Run tests
+        run: python tests/test_core.py
+
+      - name: Build exe
+        run: python build_exe.py
+
       - uses: actions/upload-artifact@v4
         with:
-          name: DRAWCADPRO-windows
-          path: DRAWCAD_PRO_v5/avmk_cad/dist/DRAWCADPRO
+          name: DrawCAD-Pro
+          path: dist/*
